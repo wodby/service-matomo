@@ -20,7 +20,7 @@ configuration for Matomo.
 | Service name | `matomo` |
 | Type | Application service |
 | Image | [`wodby/matomo`](https://github.com/wodby/matomo) `-apache` variant: Matomo, Apache and PHP-FPM, prebuilt |
-| Versions | `5` |
+| Versions | `6` (default), `5` |
 | Endpoint | HTTP on port 80 |
 | Service links | Database (MariaDB or MySQL), required; Files storage, required; SMTP server |
 | Settings | Admin username, Admin password (required), Admin email (required), Website URL |

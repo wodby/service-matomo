@@ -50,6 +50,9 @@ pods are replaced (on the first deployment, right after the install):
 - **Later deployments:** it runs `php console core:update --yes`. The previous version keeps serving on the updated
   database until the new one is ready. If the update fails, the deployment stops before the rollout.
 - Changing the admin settings after the first deployment does not change the account; change it in Matomo.
+- **Matomo 5 to 6:** switching the service to version `6` runs the same update on the next deployment. It changes the
+  database schema and can't be undone by switching back, so back up the database first. Matomo 6 removes the SEO
+  plugin and turns on Tracking Spam Prevention.
 
 ## Archiving
 
@@ -58,7 +61,7 @@ and runs Matomo's other scheduled tasks.
 
 ## Limits
 
-- Matomo 5 on PHP 8.4, with MariaDB or MySQL.
+- Matomo 6 (default) or Matomo 5 (long-term support), both on PHP 8.4, with MariaDB or MySQL.
 - Plugins that change the tracker script `matomo.js` rebuild it in the container where they run; restart the service
   after activating one so every replica serves the new script.
 - No development workspace.
