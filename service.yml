@@ -12,6 +12,7 @@ labels:
 options:
 - version: '6'
   tag: 6-apache-r28
+  digest: sha256:207aef690caa09191cb4a5492e175cba027621c71ce5fae629045f515c1ec3e0
   default: true
 - version: '5'
   tag: 5-apache-r26
