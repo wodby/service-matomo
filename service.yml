@@ -11,12 +11,12 @@ labels:
 # The prebuilt wodby/matomo image: Matomo, Apache and PHP-FPM in one container.
 options:
 - version: '6'
-  tag: 6-apache-r28
-  digest: sha256:207aef690caa09191cb4a5492e175cba027621c71ce5fae629045f515c1ec3e0
+  tag: 6-apache-r29
+  digest: sha256:4b44a8504c18b450fb33b244f021f319bb8b34b115f6aa7561fbe621381083c9
   default: true
 - version: '5'
-  tag: 5-apache-r28
-  digest: sha256:edec3b184ce79aa53c276f9927c87098361982d82b5a47dc9c5e617c64a6e2df
+  tag: 5-apache-r29
+  digest: sha256:7d4b22a52cff9352d7c572b3ccdbfad018d5d01a0ccfc32bd518ad43ea3f54b4
   eol: '2027-11-23T00:00:00+00:00'
 endpoints:
 - name: http
